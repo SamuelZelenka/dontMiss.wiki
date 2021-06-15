@@ -1,0 +1,1 @@
+The game is a pixel art style game where the colors should clearly contrast with the background. it is important to be able to clearly and quickly distinguish dangerous projectiles and ships, as well as the visuals on the ships, should match their abilities to be able to predict their behavior.
